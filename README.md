@@ -1,10 +1,4 @@
-## Hi there 
-
-<!--
-**sanskar-24-bit/sanskar-24-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
+-    Hi , I'm Sanskar Shinde
 - 🔭 I’m interested in Data Science and ML
 - 🌱 I’m currently learning EE at VJTI
 - 👯 I’m looking to collaborate on ...
